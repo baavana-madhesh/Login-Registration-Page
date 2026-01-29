@@ -4,7 +4,7 @@ import axios from "axios";
 import "bootstrap/dist/css/bootstrap.min.css";
 import Dashboard from "./components/Dashboard";
 
-const API =process.env.API||"https://login-registration-page.onrender.com";
+const API =process.env.REACT_APP||"https://login-registration-page.onrender.com";
 
 function App() {
   const [isLogin, setIsLogin] = useState(true);
